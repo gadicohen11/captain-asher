@@ -1,4 +1,4 @@
-var CACHE='captain-asher-v47';
+var CACHE='captain-asher-v48';
 var ASSETS=['./','./index.html','./manifest.webmanifest','./icon-180.png'];
 var WAIT=2500; /* on slow or half-dead wifi, start from the stored copy after this long */
 self.addEventListener('install',function(e){self.skipWaiting();e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(ASSETS.map(function(u){return new Request(u,{cache:'reload'})}))}))});
